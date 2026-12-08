@@ -276,13 +276,5 @@ I am interested in data analytics, problem-solving, and transforming raw data in
 - **GitHub:** [IshitaGujarathi](https://github.com/IshitaGujarathi)
 - **LinkedIn:** [Connect with me](https://linkedin.com/in/ishita-gujarathi-370186302/)
 
-## 🙏 Acknowledgements
-
-The project uses the DataCo Supply Chain dataset and builds upon the original project inspiration by Thawfeeqa.
-
-The data preparation, analysis workflow, SQL queries, MySQL integration, visualizations, and Power BI implementation have been customized and extended as part of my learning and portfolio development.
-
----
-
 
 **Built by Ishita Gujarathi | Data Analytics Portfolio Project**
